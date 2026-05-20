@@ -1,0 +1,1 @@
+Site müziği için MP3 dosyanızı bu klasöre koyup adını music.mp3 yapın.
